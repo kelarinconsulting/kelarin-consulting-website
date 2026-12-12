@@ -3,7 +3,6 @@ import {
   ArrowDownRight,
   ArrowUpRight,
   Check,
-  Command,
   ExternalLink,
   Layers3,
   Menu,
