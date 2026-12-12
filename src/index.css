@@ -1535,3 +1535,12 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+/* Sembunyikan badge floating Powered by Netlify */
+a[href*="netlify.com"][aria-label*="Netlify"],
+div[class*="netlify-drawer"],
+iframe[title*="Netlify"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
