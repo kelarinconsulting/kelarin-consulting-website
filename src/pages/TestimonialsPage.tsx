@@ -137,18 +137,6 @@ export const TestimonialsPage: React.FC = () => {
           "According to Nielsen consumer trust insights, recommendations and real experiences from peers remain among the strongest decision drivers.",
           "Menurut riset kepercayaan konsumen Nielsen, rekomendasi dan pengalaman nyata pelanggan lain termasuk faktor terkuat dalam pengambilan keputusan.",
         )}
-        meta={
-          <div className="flex flex-col gap-1 font-mono text-[11px] text-[#8E98A8] tabular-nums lg:items-end">
-            <span className="inline-flex items-center gap-1.5 text-[#F1F3F5]">
-              <Star className="h-3.5 w-3.5 fill-[#EF8263] text-[#EF8263]" />
-              4.9 / 5.0 {t("Client Rating", "Rating Klien")}
-            </span>
-            <span>
-              {WRITTEN_TESTIMONIALS.length} {t("Reviews", "Ulasan")} /{" "}
-              {VIDEO_TESTIMONIALS.length} {t("Stories", "Cerita Video")}
-            </span>
-          </div>
-        }
       />
 
       {/* Written Testimonials — Editorial Spotlight + Open Hairline Matrix */}

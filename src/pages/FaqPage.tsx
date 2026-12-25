@@ -147,22 +147,6 @@ export const FaqPage: React.FC = () => {
           "Clear answers on pricing tiers, hosting add-ons, revisions, ownership, tech stack, and student workflows, structured for quick browsing and SEO readiness.",
           "Penjelasan transparan seputar harga paket, hosting, revisi, kepemilikan source code, teknologi, hingga layanan mahasiswa.",
         )}
-        meta={
-          <div className="flex flex-col gap-1 font-mono text-[11px] text-[#8E98A8] tabular-nums lg:items-end">
-            <span className="text-[#CFCFCF]">
-              {FAQ_ITEMS.length} {t("Entries", "Pertanyaan")}
-            </span>
-            <a
-              href={buildWhatsAppUrl(waMessage)}
-              target="_blank"
-              rel="noreferrer"
-              className="group inline-flex items-center gap-1 text-[#4ED5F0] transition hover:underline"
-            >
-              <span>WhatsApp {COMPANY.whatsappDisplay}</span>
-              <ArrowUpRight className="h-3 w-3 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-            </a>
-          </div>
-        }
       >
         <div className="max-w-md">
           <Input
